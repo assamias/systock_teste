@@ -1,0 +1,8 @@
+PARTE 1
+-Ferramenta: PostgreSQL local + DBeaver para importar; Excel e Bloco de Notas para preparar os CSVs.
+
+-Estrutura: 5 abas (venda, pedido_compra, entradas_mercadoria, produtos_filial, fornecedor), com as colunas e os tipos de cada uma (tabela do arquivo).
+
+-Tratamentos: conversão de XLSX para CSV; remoção das linhas vazias do fim de cada arquivo; delimitador ";" ; mapeamento de idproduto para produto_id; idfornecedor como texto.
+
+-Ajustes: adição da coluna ordem_compra em entradas_mercadoria; correção da chave primária e dos typos em produtos_filial e fornecedor; os problemas de importação acima.

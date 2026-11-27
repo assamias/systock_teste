@@ -4,11 +4,11 @@ Este repositório contém a resolução completa do desafio técnico, incluindo 
 
 ## 📁 Estrutura do Repositório
 
-- `backup/systock_teste.sql`: Backup completo do banco de dados PostgreSQL analisado.
-- `sql/01_ddl_ajustado.sql`: Scripts de criação das tabelas com os ajustes estruturais aplicados.
-- `sql/02_consultas_basicas.sql`: Consultas SQL da Parte 2 (consumo mensal e requisições pendentes).
-- `sql/03_transformacoes_trigger.sql`: Consulta consolidada e trigger da Parte 3.
-- `sql/04_validacao_cliente.sql`: Consultas de apoio para a reunião de validação (Parte 4).
+- `sytock_teste/dump-systock_teste.sql`: Backup completo do banco de dados PostgreSQL analisado. 
+- `sql/parte1_ documentacao_ajustes.sql`: Scripts de criação das tabelas com os ajustes estruturais aplicados.(Parte 1)
+- `sql/02_consultas.sql`: Consultas SQL da Parte 2 (consumo mensal e requisições pendentes).
+- `sql/03_transformacoes.sql`: Consulta consolidada e trigger da Parte 3.
+- `sql/04_validacao.sql`: Consultas de apoio para a reunião de validação (Parte 4).
 
 ## 🛠️ Como Restaurar o Banco de Dados
 
